@@ -1,6 +1,6 @@
 # QuickDelete
 
-Simple addon to configure the deletion of rare items. Possible configurations are:
+Simple addon for World or Warcraft 3.3.5 to configure the deletion of rare items. Possible configurations are:
 * Original (Type DELETE)
 * Popup (click Yes/No to confirm)
 * No popup (Instant delete)
