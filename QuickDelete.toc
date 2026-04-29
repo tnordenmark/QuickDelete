@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: QuickDelete
+## Notes: Adds options to bypass or automate item deletion confirmation.
+## Author: JTN
+## SavedVariables: QuickDeleteDB
+
+QuickDelete.lua
